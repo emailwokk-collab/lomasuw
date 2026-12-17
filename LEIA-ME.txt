@@ -1,0 +1,27 @@
+# Site Ocik Contabilidade
+
+Site institucional responsivo em HTML, CSS e Bootstrap.
+
+## Arquivos
+- `index.html`: página inicial.
+- `sobre.html`: apresentação institucional.
+- `politica-privacidade.html`: política de privacidade.
+- `politica-cookies.html`: política de cookies.
+- `aviso-privacidade.html`: aviso resumido de privacidade.
+- `direitos-lgpd.html`: direitos dos titulares conforme LGPD.
+- `gerenciar-cookies.html`: preferências locais de cookies.
+- `termos-de-uso.html`: termos de uso.
+- `assets/`: imagens fornecidas, CSS e JavaScript.
+
+## Como visualizar
+Abra `index.html` no navegador. Para publicar, envie a pasta completa para a hospedagem mantendo a estrutura de pastas.
+
+## Antes de publicar
+1. **Confirme o telefone:** foi fornecido como `(11) 2213-268`, aparentemente incompleto. O número foi mantido como informado e marcado para conferência.
+2. Revise os dados cadastrais, endereço, e-mail e data de abertura.
+3. Revise as páginas legais com o responsável pela empresa ou profissional jurídico/privacidade, para adequá-las aos processos reais de coleta, atendimento, armazenamento, fornecedores, cookies e ferramentas instaladas.
+4. A interface de consentimento demonstra preferências no navegador, mas não substitui uma plataforma completa de gestão de consentimento nem bloqueia automaticamente scripts de terceiros. Se instalar Google Analytics, Google Ads tags, pixels ou outros rastreadores, configure o consentimento e a documentação adequadamente.
+5. As descrições de atuação são genéricas e devem ser ajustadas aos serviços efetivamente oferecidos.
+6. O layout utiliza Bootstrap e Bootstrap Icons por CDN, portanto a hospedagem precisa permitir acesso à internet para carregar esses recursos.
+
+As páginas legais são modelos informativos iniciais e não constituem parecer jurídico ou garantia de conformidade automática com a LGPD.
